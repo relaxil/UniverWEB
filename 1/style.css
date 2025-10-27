@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.header .title {
+  width: 100%;
+  text-align: center;
+  background-color: #a9d5f4;
+}
+.header .title span {
+  color: red;
+  font-size: 64px;
+  font-style: italic;
+}
+.header .nav {
+  margin-top: 10px;
+  padding: 5px;
+  background: linear-gradient(to bottom, #e4f0fd, #a9d8f8);
+}
+.header .nav a {
+  display: inline-block;
+  padding: 15px 35px;
+  text-decoration: none;
+  color: black;
+  font-size: 21px;
+  background: #e5eff9;
+  margin-right: 5px;
+  border-radius: 5px;
+  box-shadow: 2px 2px 1px black;
+  font-weight: 700;
+}
+
+.content {
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.container .left {
+  width: 10%;
+  float: left;
+  border-radius: 5px;
+  margin-right: 10px;
+  background: linear-gradient(to bottom, #e4f0fd, #a9d8f8);
+}
+.container .right {
+  float: right;
+  width: 10%;
+  margin-left: 10px;
+  border-radius: 5px;
+  background: linear-gradient(to bottom, #e4f0fd, #a9d8f8);
+}
+.container .center {
+  overflow: hidden;
+  background: #e0ecff;
+}
+
+.col {
+  margin: 10px;
+  border-radius: 10px;
+  background: #e1effd;
+  padding: 5px;
+  box-shadow: 2px 2px 5px grey;
+}
+.col .title {
+  text-align: center;
+  padding: 5px;
+  background-color: #87c9f5;
+  border-radius: 15px;
+}
+.col .desc {
+  padding: 10px;
+  text-align: justify;
+}
+
+.cards {
+  margin: 30px;
+}
+.card {
+  position: relative;
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+.card .image img {
+  display: block;
+  width: 200px;
+}
+.card:hover .hide-text {
+  display: block;
+}
+.card .hide-text {
+  display: none;
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  background: rgba(128, 128, 128, 0.5);
+  text-align: center;
+  font-weight: 700;
+  padding: 10px 0;
+}
